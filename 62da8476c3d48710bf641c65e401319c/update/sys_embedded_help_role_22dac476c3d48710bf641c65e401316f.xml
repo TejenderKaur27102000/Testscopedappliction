@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_1989102_xopstest.admin" name="x_1989102_xopstest.admin">66dac476c3d48710bf641c65e401316c</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 13:18:41</sys_created_on>
+        <sys_id>22dac476c3d48710bf641c65e401316f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>66dac476c3d48710bf641c65e401316c</sys_name>
+        <sys_package display_value="xopstest" source="x_1989102_xopstest">62da8476c3d48710bf641c65e401319c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="xopstest">62da8476c3d48710bf641c65e401319c</sys_scope>
+        <sys_update_name>sys_embedded_help_role_22dac476c3d48710bf641c65e401316f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 13:18:41</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
